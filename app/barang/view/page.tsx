@@ -44,7 +44,7 @@ export default function ViewPage() {
   };
   return (
     <>
-      <div className="text-xl font-bold">Tampil Barang</div>
+      <div className="text-xl font-bold">Tampil Data Barang</div>
       {/* Buat tombol untuk tambah data */}
       <div className="my-3 lg:text-right sm:text-left text-center">
         {/* <a href="./add" className="btn btn-success text-white">Tambah Barang</a> */}
